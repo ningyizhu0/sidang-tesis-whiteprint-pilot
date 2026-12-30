@@ -1,0 +1,16 @@
+/* shadcn preset b5xKlRdy6 — decoded 2026-12-28
+   style: luma · baseColor: mist · theme: violet · chart: violet
+   iconLibrary: hugeicons · font: space-grotesk · radius: large
+   Used here as component-structure tokens; engineering-whiteprint owns the skin. */
+:root{
+  --shadcn-preset:"b5xKlRdy6";
+  --shadcn-style:"luma";
+  --shadcn-base-color:"mist";
+  --shadcn-theme:"violet";
+  --shadcn-chart-color:"violet";
+  --shadcn-icon-library:"hugeicons";
+  --shadcn-font:"Space Grotesk";
+  --shadcn-radius:0.75rem;
+  --shadcn-violet:#5b4bd6;
+  --shadcn-violet-soft:#f2f0ff;
+}
